@@ -42,7 +42,7 @@ No Node for deploying the contract? Open remix.ethereum.org, paste `CertificateR
 - Public verification shows student details to anyone holding the PDF or QR link.
 - Changing CONTRACT_ADDRESS makes earlier certificates show as invalid.
 - Render's free plan sleeps when idle, so the first request can take about a minute.
-
+Deployment update
 ## Troubleshooting
 - `Missing env variable`: add it in `.env` or Render.
 - `insufficient funds`: get more Sepolia ETH.
